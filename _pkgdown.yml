@@ -28,6 +28,10 @@ navbar:
     left: [intro, reference, news]
     right: [search, github]
 
+authors:
+  Pavel Akhtyamov:
+    href: https://akhtyamov.com
+
 reference:
   - title: Core H-score
     desc: Compute rank matrices, H-scores, and empirical permutation p-values.

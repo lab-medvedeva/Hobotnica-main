@@ -1,13 +1,38 @@
 Package: Hobotnica
 Type: Package
-Title: Rank statistics for comparing different groups in dataset
-Version: 0.1.0
-Author: Who wrote it
-Maintainer: Alexey Sizykh <sizykh.ad@phystech.edu>
-Description: More about what it does (maybe more than one line)
-    Use four spaces when indenting paragraphs within the Description.
-License: MIT
+Title: Rank Statistics for Evaluating Molecular Signature Quality
+Version: 1.1.0
+Authors@R: c(
+    person("Alexey", "Stupnikov", role = "aut",
+           comment = "Original method and F1000Research paper"),
+    person("Alexey", "Sizykh", email = "sizykh.ad@phystech.edu", role = "aut",
+           comment = "Original R package implementation"),
+    person("Pavel", "Akhtyamov", email = "akhtyamovpavel@gmail.com",
+           role = c("aut", "cre"),
+           comment = "Package maintenance, Python port, and streaming H-score"),
+    person("Anna", "Budkina", role = "ctb"),
+    person("Yulia", "Medvedeva", role = c("aut", "ths"))
+  )
+Description: Computes the Hobotnica rank-based H-score to measure how well a
+    sample annotation separates groups in a pairwise distance matrix. Provides
+    permutation-based null distributions and p-values, random gene signature
+    sampling, signature length curves, and MDS plots.
+License: GPL-2
+URL: https://github.com/lab-medvedeva/Hobotnica-main,
+    https://lab-medvedeva.github.io/Hobotnica-main/
+BugReports: https://github.com/lab-medvedeva/Hobotnica-main/issues
 Encoding: UTF-8
-LazyData: true
-Depends: doParallel, ggplot2
-Imports: doParallel, ggplot2
+RoxygenNote: 7.3.3
+Imports:
+    doParallel,
+    foreach,
+    ggplot2,
+    parallel,
+    rlang,
+    stats
+Suggests:
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3

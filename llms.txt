@@ -24,7 +24,7 @@ within-class ranks, and let $`R_{\min}`$ and $`R_{\max}`$ be the minimum
 and maximum possible sums for those class sizes. Then:
 
 ``` math
-H = \max\!\left(0,\; 1 - \frac{R_{\text{in}} - R_{\min}}{R_{\max} - R_{\min}}\right)
+H = \max\left(0, 1 - \frac{R_{\text{in}} - R_{\min}}{R_{\max} - R_{\min}}\right)
 ```
 
 | H | Meaning |

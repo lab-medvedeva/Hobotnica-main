@@ -8,7 +8,7 @@
 - **Alexey Sizykh**. Author.  
   Original R package implementation
 
-- **Pavel Akhtyamov**. Author, maintainer.  
+- **[Pavel Akhtyamov](https://akhtyamov.com)**. Author, maintainer.  
   Package maintenance, Python port, and streaming H-score
 
 - **Anna Budkina**. Contributor.

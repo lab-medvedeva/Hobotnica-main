@@ -1,0 +1,15 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rcheck/
+*.tar.gz
+docs/
+python/__pycache__/
+python/.pytest_cache/
+python/*.egg-info/
+python/build/
+python/dist/
+**/__pycache__/
+*.pyc
+.DS_Store

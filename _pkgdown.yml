@@ -1,0 +1,48 @@
+url: https://lab-medvedeva.github.io/Hobotnica-main/
+
+template:
+  bootstrap: 5
+  bootswatch: flatly
+  bslib:
+    primary: "#0f4c5c"
+    link-color: "#0f766e"
+    base_font: {google: "Inter"}
+    heading_font: {google: "Space Grotesk"}
+    code_font: {google: "JetBrains Mono"}
+
+home:
+  title: "Hobotnica: Rank Statistics for Molecular Signature Quality"
+  description: >
+    Rank-based H-score for quantifying sample separation in pairwise distance
+    matrices, with R and Python front-ends.
+  links:
+    - text: Read the F1000Research paper
+      href: https://doi.org/10.12688/f1000research.74846.2
+    - text: Python package documentation
+      href: https://github.com/lab-medvedeva/Hobotnica-main/tree/main/python
+    - text: GPU distance matrices (GADES)
+      href: https://github.com/lab-medvedeva/GADES-main
+
+navbar:
+  structure:
+    left: [intro, reference, news]
+    right: [search, github]
+
+reference:
+  - title: Core H-score
+    desc: Compute rank matrices, H-scores, and empirical permutation p-values.
+    contents:
+      - Hobotnica
+      - HobotnicaRankMatrix
+      - HobotnicaFromRanks
+      - HobotnicaPvalue
+  - title: Null Models & Signature Exploration
+    desc: Build permutation and random-signature null distributions.
+    contents:
+      - GenerateDistributionByPermutations
+      - GenerateRandomSignatures
+  - title: Visualisation
+    desc: Diagnostic ggplot2 plots for separation geometry and signature length.
+    contents:
+      - MDSPlotter
+      - LengthPlotter

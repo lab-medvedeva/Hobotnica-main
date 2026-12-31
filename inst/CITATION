@@ -1,0 +1,21 @@
+bibentry(
+  bibtype  = "Article",
+  title    = "Hobotnica: exploring molecular signature quality",
+  author   = c(
+    person("Alexey", "Stupnikov"),
+    person("Alexey", "Sizykh"),
+    person("Anna", "Budkina"),
+    person("Alexander", "Favorov"),
+    person("Bahman", "Afsari"),
+    person("Sarah", "Wheelan"),
+    person("Luigi", "Marchionni"),
+    person("Yulia", "Medvedeva")
+  ),
+  journal  = "F1000Research",
+  year     = "2022",
+  volume   = "10",
+  pages    = "1260",
+  doi      = "10.12688/f1000research.74846.2",
+  url      = "https://doi.org/10.12688/f1000research.74846.2",
+  header   = "To cite Hobotnica in publications, please use:"
+)

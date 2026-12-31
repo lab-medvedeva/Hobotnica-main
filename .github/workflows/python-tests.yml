@@ -1,0 +1,63 @@
+name: Python & R-Parity Tests
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+permissions:
+  contents: read
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install Python package and test extras
+        run: |
+          python -m pip install --upgrade pip
+          pip install "./python[plot,test]"
+
+      - name: Run pytest
+        run: pytest -v
+        working-directory: python
+
+  r-python-parity:
+    runs-on: ubuntu-latest
+    name: R vs Python numerical parity (1e-12)
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: release
+          use-public-rspm: true
+
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          needs: install
+
+      - name: Install R Hobotnica package
+        run: R CMD INSTALL --no-multiarch .
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python hobotnica
+        run: pip install "./python[plot,test]"
+
+      - name: Run cross-language parity tests (must NOT skip)
+        run: pytest -v -rs tests/test_against_r.py
+        working-directory: python
